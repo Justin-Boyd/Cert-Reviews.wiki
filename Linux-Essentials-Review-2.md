@@ -14,7 +14,7 @@ D. apt install
   <summary>Answer</summary>
 
   ```
-  ?
+  A
   ```
 </details>
 
@@ -34,7 +34,7 @@ D. rpm –qp /etc/exports
   <summary>Answer</summary>
 
   ```
-  ?
+  B
   ```
 </details>
 
@@ -54,7 +54,7 @@ D. Conditions for distributing and modifying licensed software
   <summary>Answer</summary>
 
   ```
-  ?
+  D
   ```
 </details>
 
@@ -74,7 +74,7 @@ D. apt requires package
   <summary>Answer</summary>
 
   ```
-  ?
+  C
   ```
 </details>
 
@@ -96,7 +96,7 @@ E. Software as a Service (SaaS)
   <summary>Answer</summary>
 
   ```
-  ?
+  A, B and E
   ```
 </details>
 
@@ -116,7 +116,7 @@ D. show ls
   <summary>Answer</summary>
 
   ```
-  ?
+  B
   ```
 </details>
 
@@ -136,7 +136,7 @@ D. $
   <summary>Answer</summary>
 
   ```
-  ?
+  A
   ```
 </details>
 
@@ -156,7 +156,7 @@ D. To include the contents of subdirectories
   <summary>Answer</summary>
 
   ```
-  ?
+  D
   ```
 </details>
 
@@ -176,7 +176,7 @@ D. dir -r Documents
   <summary>Answer</summary>
 
   ```
-  ?
+  B and C
   ```
 </details>
 
@@ -196,7 +196,7 @@ D. export PATH=/new/dir:$PATH
   <summary>Answer</summary>
 
   ```
-  ?
+  B and D
   ```
 </details>
 
@@ -216,7 +216,7 @@ D. /home/Documents
   <summary>Answer</summary>
 
   ```
-  ?
+  A
   ```
 </details>
 
@@ -238,7 +238,7 @@ E. cp $?.py /tmp/
   <summary>Answer</summary>
 
   ```
-  ?
+  B
   ```
 </details>
 
@@ -260,7 +260,7 @@ E. search MyScript.py
   <summary>Answer</summary>
 
   ```
-  ?
+  A
   ```
 </details>
 
@@ -280,7 +280,7 @@ D. The name of the file in the command should be Script.py, not script.py.
   <summary>Answer</summary>
 
   ```
-  ?
+  D
   ```
 </details>
 
@@ -300,7 +300,7 @@ D. rm -v !(“file-name”)
   <summary>Answer</summary>
 
   ```
-  ?
+  D
   ```
 </details>
 
@@ -320,7 +320,7 @@ D. mkdir -p 1/2/3/4/5 6 7
   <summary>Answer</summary>
 
   ```
-  ?
+  D
   ```
 </details>
 
@@ -341,7 +341,7 @@ D. ls -l ????.py
   <summary>Answer</summary>
 
   ```
-  ?
+  D
   ```
 </details>
 
@@ -361,7 +361,7 @@ D. what passwd
   <summary>Answer</summary>
 
   ```
-  ?
+  A and B
   ```
 </details>
 
@@ -381,7 +381,7 @@ D. There is no way to do this.
   <summary>Answer</summary>
 
   ```
-  ?
+  A
   ```
 </details>
 
@@ -401,7 +401,7 @@ D. locate
   <summary>Answer</summary>
 
   ```
-  ?
+  D
   ```
 </details>
 
@@ -421,7 +421,7 @@ D. By changing their permissions so only some users can see them
   <summary>Answer</summary>
 
   ```
-  ?
+  A
   ```
 </details>
 
@@ -441,7 +441,7 @@ D. mv /root/Desktop/MyFile ./..
   <summary>Answer</summary>
 
   ```
-  ?
+  B
   ```
 </details>
 
@@ -461,7 +461,7 @@ D. #
   <summary>Answer</summary>
 
   ```
-  ?
+  B
   ```
 </details>
 
@@ -481,7 +481,7 @@ D. ls -subdir
   <summary>Answer</summary>
 
   ```
-  ?
+  C
   ```
 </details>
 
@@ -501,7 +501,7 @@ D. create file1 file2 file3
   <summary>Answer</summary>
 
   ```
-  ?
+  C
   ```
 </details>
 
@@ -521,7 +521,7 @@ D. echo [1 , 222]<list.s
   <summary>Answer</summary>
 
   ```
-  ?
+  B
   ```
 </details>
 
@@ -543,7 +543,7 @@ E. tar –czf backup.tar.gz /home
   <summary>Answer</summary>
 
   ```
-  ?
+  E
   ```
 </details>
 
@@ -565,7 +565,7 @@ E. echo “123” > foo.txt
   <summary>Answer</summary>
 
   ```
-  ?
+  E
   ```
 </details>
 
@@ -587,7 +587,7 @@ E. !
   <summary>Answer</summary>
 
   ```
-  ?
+  D
   ```
 </details>
 
@@ -607,7 +607,7 @@ D. tail –n 5 file.txt
   <summary>Answer</summary>
 
   ```
-  ?
+  D
   ```
 </details>
 
@@ -632,7 +632,7 @@ D. abc
   <summary>Answer</summary>
 
   ```
-  ?
+  D
   ```
 </details>
 
@@ -654,7 +654,7 @@ E. MySQL
   <summary>Answer</summary>
 
   ```
-  ?
+  C
   ```
 </details>
 
@@ -674,7 +674,7 @@ D. Standard error to a standard output
   <summary>Answer</summary>
 
   ```
-  ?
+  D
   ```
 </details>
 
@@ -694,7 +694,7 @@ D. i temporarily suspends editing of a file to the background; a terminates edit
   <summary>Answer</summary>
 
   ```
-  ?
+  B
   ```
 </details>
 
@@ -714,7 +714,7 @@ D. The stderr from the command ifconfig is saved to the file bar.txt.
   <summary>Answer</summary>
 
   ```
-  ?
+  B
   ```
 </details>
 
@@ -734,7 +734,7 @@ D. echo -c MyString | MD5
   <summary>Answer</summary>
 
   ```
-  ?
+  C
   ```
 </details>
 
@@ -754,7 +754,7 @@ D. grep -i mate myfile.txt
   <summary>Answer</summary>
 
   ```
-  ?
+  B and D
   ```
 </details>
 
@@ -774,7 +774,7 @@ D. grep 06 birthdays | grep 05
   <summary>Answer</summary>
 
   ```
-  ?
+  C
   ```
 </details>
 
@@ -794,7 +794,7 @@ D. echo “ABC" | myfile.txt
   <summary>Answer</summary>
 
   ```
-  ?
+  C
   ```
 </details>
 
@@ -814,7 +814,7 @@ D. /
   <summary>Answer</summary>
 
   ```
-  ?
+  C
   ```
 </details>
 
@@ -836,7 +836,7 @@ E. sed 's/amy, Amy/' file > newfile
   <summary>Answer</summary>
 
   ```
-  ?
+  D
   ```
 </details>
 
@@ -858,7 +858,7 @@ E. tar work > work.tar
   <summary>Answer</summary>
 
   ```
-  ?
+  B
   ```
 </details>
 
@@ -878,7 +878,7 @@ D. /usr/local/bin/script.sh
   <summary>Answer</summary>
 
   ```
-  ?
+  A
   ```
 </details>
 
@@ -904,7 +904,7 @@ E. test1 script.sh
   <summary>Answer</summary>
 
   ```
-  ?
+  B
   ```
 </details>
 
@@ -924,7 +924,7 @@ D. var=“hello world”
   <summary>Answer</summary>
 
   ```
-  ?
+  A and D
   ```
 </details>
 
@@ -946,7 +946,7 @@ E. uncompress download.bz.2
   <summary>Answer</summary>
 
   ```
-  ?
+  C
   ```
 </details>
 
@@ -966,7 +966,7 @@ D. cat -sort names.txt
   <summary>Answer</summary>
 
   ```
-  ?
+  C
   ```
 </details>
 
@@ -986,7 +986,7 @@ D. bzip2 -a file
   <summary>Answer</summary>
 
   ```
-  ?
+  A and C
   ```
 </details>
 
@@ -1006,7 +1006,7 @@ D. 1> file
   <summary>Answer</summary>
 
   ```
-  ?
+  B
   ```
 </details>
 
@@ -1026,7 +1026,7 @@ D. All of the above
   <summary>Answer</summary>
 
   ```
-  ?
+  D
   ```
 </details>
 
@@ -1046,7 +1046,7 @@ D. type file1 file2 file3 >> newfile
   <summary>Answer</summary>
 
   ```
-  ?
+  B
   ```
 </details>
 
@@ -1066,7 +1066,7 @@ D. cut -f 4 /etc/passwd > newfile
   <summary>Answer</summary>
 
   ```
-  ?
+  B
   ```
 </details>
 
@@ -1086,7 +1086,7 @@ D. <format=BASH>
   <summary>Answer</summary>
 
   ```
-  ?
+  C
   ```
 </details>
 
@@ -1106,7 +1106,7 @@ D. cat -n a.list
   <summary>Answer</summary>
 
   ```
-  ?
+  D
   ```
 </details>
 
@@ -1126,7 +1126,7 @@ D. zip -password “locked.zip” file1 file2 file3
   <summary>Answer</summary>
 
   ```
-  ?
+  A and C
   ```
 </details>
 
@@ -1148,7 +1148,7 @@ E. Run the zlist command.
   <summary>Answer</summary>
 
   ```
-  ?
+  A
   ```
 </details>
 
@@ -1170,7 +1170,7 @@ E. All of the above
   <summary>Answer</summary>
 
   ```
-  ?
+  D
   ```
 </details>
 
@@ -1192,7 +1192,7 @@ E. actdat=date
   <summary>Answer</summary>
 
   ```
-  ?
+  A
   ```
 </details>
 
@@ -1212,7 +1212,7 @@ D. xz -info compressed.xz
   <summary>Answer</summary>
 
   ```
-  ?
+  C
   ```
 </details>
 
@@ -1234,7 +1234,7 @@ E. User accounts ordered by number of files
   <summary>Answer</summary>
 
   ```
-  ?
+  C
   ```
 </details>
 
@@ -1254,7 +1254,7 @@ D. It immediately outputs all new messages written to the system journal.
   <summary>Answer</summary>
 
   ```
-  ?
+  C
   ```
 </details>
 
@@ -1274,7 +1274,7 @@ D. 99
   <summary>Answer</summary>
 
   ```
-  ?
+  B
   ```
 </details>
 
@@ -1296,7 +1296,7 @@ E. /usr/examples/
   <summary>Answer</summary>
 
   ```
-  ?
+  A
   ```
 </details>
 
@@ -1318,7 +1318,7 @@ E. ipconfig
   <summary>Answer</summary>
 
   ```
-  ?
+  C
   ```
 </details>
 
@@ -1338,7 +1338,7 @@ D. Linux extension module attached to the GPIO pins
   <summary>Answer</summary>
 
   ```
-  ?
+  C
   ```
 </details>
 
@@ -1360,7 +1360,7 @@ E. In the RNAME record for 198-51-100-165.rev.apra
   <summary>Answer</summary>
 
   ```
-  ?
+  A
   ```
 </details>
 
@@ -1383,7 +1383,7 @@ E. total: used: free: available:
   <summary>Answer</summary>
 
   ```
-  ?
+  E
   ```
 </details>
 
@@ -1403,7 +1403,7 @@ D. kill -TERM 123
   <summary>Answer</summary>
 
   ```
-  ?
+  D
   ```
 </details>
 
@@ -1423,7 +1423,7 @@ D. top
   <summary>Answer</summary>
 
   ```
-  ?
+  C and D
   ```
 </details>
 
@@ -1443,7 +1443,7 @@ D. Solid-state disks provide faster access to stored data than hard disks.
   <summary>Answer</summary>
 
   ```
-  ?
+  A and D
   ```
 </details>
 
@@ -1463,7 +1463,7 @@ D. Detected viruses
   <summary>Answer</summary>
 
   ```
-  ?
+  A
   ```
 </details>
 
@@ -1483,7 +1483,7 @@ D. /tmp/logs
   <summary>Answer</summary>
 
   ```
-  ?
+  A
   ```
 </details>
 
@@ -1503,7 +1503,7 @@ D. /tmp/logs/apt/log.history
   <summary>Answer</summary>
 
   ```
-  ?
+  C
   ```
 </details>
 
@@ -1523,7 +1523,7 @@ D. ifconfig -r
   <summary>Answer</summary>
 
   ```
-  ?
+  B
   ```
 </details>
 
@@ -1543,7 +1543,7 @@ D. ping -c 50 destination_address
   <summary>Answer</summary>
 
   ```
-  ?
+  D
   ```
 </details>
 
@@ -1563,7 +1563,7 @@ D. netstat -at
   <summary>Answer</summary>
 
   ```
-  ?
+  C
   ```
 </details>
 
@@ -1585,7 +1585,7 @@ E. ip addr show
   <summary>Answer</summary>
 
   ```
-  ?
+  A, D and E
   ```
 </details>
 
@@ -1605,7 +1605,7 @@ D. dmesg --level=err
   <summary>Answer</summary>
 
   ```
-  ?
+  D
   ```
 </details>
 
@@ -1625,7 +1625,7 @@ D. /var/hosts.txt
   <summary>Answer</summary>
 
   ```
-  ?
+  A
   ```
 </details>
 
@@ -1647,7 +1647,7 @@ E. Default user shells
   <summary>Answer</summary>
 
   ```
-  ?
+  B, C and E
   ```
 </details>
 
@@ -1669,7 +1669,7 @@ E. r-xr-X--t
   <summary>Answer</summary>
 
   ```
-  ?
+  A
   ```
 </details>
 
@@ -1689,7 +1689,7 @@ D. chown G&U:SpecialGroup,user200 MyFile7
   <summary>Answer</summary>
 
   ```
-  ?
+  C
   ```
 </details>
 
@@ -1711,7 +1711,7 @@ E. None of the above
   <summary>Answer</summary>
 
   ```
-  ?
+  B and C
   ```
 </details>
 
@@ -1733,7 +1733,7 @@ E. -rw-r-xr--
   <summary>Answer</summary>
 
   ```
-  ?
+  E
   ```
 </details>
 
@@ -1753,7 +1753,7 @@ D. su Jamie
   <summary>Answer</summary>
 
   ```
-  ?
+  D
   ```
 </details>
 
@@ -1773,7 +1773,7 @@ D. chpass
   <summary>Answer</summary>
 
   ```
-  ?
+  B
   ```
 </details>
 
@@ -1793,7 +1793,7 @@ D. The ID list of the user
   <summary>Answer</summary>
 
   ```
-  ?
+  C
   ```
 </details>
 
@@ -1813,7 +1813,7 @@ D. ls -l
   <summary>Answer</summary>
 
   ```
-  ?
+  B and D
   ```
 </details>
 
@@ -1833,7 +1833,7 @@ D. sudo
   <summary>Answer</summary>
 
   ```
-  ?
+  D
   ```
 </details>
 
@@ -1853,7 +1853,7 @@ D. It creates a soft link called x to file y.
   <summary>Answer</summary>
 
   ```
-  ?
+  D
   ```
 </details>
 
@@ -1875,7 +1875,7 @@ E. passwd –a tux
   <summary>Answer</summary>
 
   ```
-  ?
+  B
   ```
 </details>
 
@@ -1895,7 +1895,7 @@ D. When a user is deleted, all files owned by the user are deleted as well.
   <summary>Answer</summary>
 
   ```
-  ?
+  A
   ```
 </details>
 
@@ -1915,7 +1915,7 @@ D. w
   <summary>Answer</summary>
 
   ```
-  ?
+  A and D
   ```
 </details>
 
@@ -1935,7 +1935,7 @@ D. All of the above
   <summary>Answer</summary>
 
   ```
-  ?
+  D
   ```
 </details>
 
@@ -1955,7 +1955,7 @@ D. chmod -t /usr/bin/passwd
   <summary>Answer</summary>
 
   ```
-  ?
+  D
   ```
 </details>
 
@@ -1977,7 +1977,7 @@ E. The amount of time, in days, that the user has existed
   <summary>Answer</summary>
 
   ```
-  ?
+  E
   ```
 </details>
 
@@ -1997,7 +1997,7 @@ D. chmod 100 MySecret
   <summary>Answer</summary>
 
   ```
-  ?
+  A
   ```
 </details>
 
@@ -2017,7 +2017,7 @@ D. groupchange James:SpecialGroup
   <summary>Answer</summary>
 
   ```
-  ?
+  B
   ```
 </details>
 
@@ -2037,7 +2037,7 @@ D. /var/structure
   <summary>Answer</summary>
 
   ```
-  ?
+  B
   ```
 </details>
 
@@ -2059,6 +2059,6 @@ E. 65536
   <summary>Answer</summary>
 
   ```
-  ?
+  C
   ```
 </details>
