@@ -22,4 +22,6 @@ Welcome to the Cert-Reviews wiki!
 
 # Network+ Kahoots
 
+[Day 1](https://create.kahoot.it/share/network-review-day-1/9946c16e-c69e-4774-9893-8487690cf025)
+
 # Security+ Kahoots
