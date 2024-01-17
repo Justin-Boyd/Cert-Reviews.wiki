@@ -1,12 +1,10 @@
 Welcome to the Cert-Reviews wiki!
 
+# Cisco CyberOps Associate Kahoots
+
 [Day 1](https://create.kahoot.it/share/cisco-cyberops-associate-review-day-1/692352e3-4b06-4b1b-a23f-ebfd528bb5cb)
 
 [Day 2 Part 1](https://create.kahoot.it/share/cisco-cyberops-associate-review-day-2-part-1/76e28ddc-d670-4674-ae8a-624a53e53efb)
-
-# Cisco CyberOps Associate Kahoots
-
-
  
 # Linux Kahoots
 
