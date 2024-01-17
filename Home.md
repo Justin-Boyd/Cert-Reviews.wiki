@@ -5,6 +5,10 @@ Welcome to the Cert-Reviews wiki!
 [Day 1](https://create.kahoot.it/share/cisco-cyberops-associate-review-day-1/692352e3-4b06-4b1b-a23f-ebfd528bb5cb)
 
 [Day 2 Part 1](https://create.kahoot.it/share/cisco-cyberops-associate-review-day-2-part-1/76e28ddc-d670-4674-ae8a-624a53e53efb)
+
+[Day 2 Part 2](https://create.kahoot.it/share/cisco-cyberops-associate-review-day-2-part-2/007e7c29-8b83-423e-9385-918e805123a4)
+
+[Day 2 Part 3](https://create.kahoot.it/share/cisco-cyberops-associate-review-day-2-part-3/2f360946-4b72-4dec-9161-2ff78aab7b52)
  
 # Linux Kahoots
 
