@@ -28,8 +28,14 @@ Welcome to the Cert-Reviews wiki!
 
 [Day 2 Part 2](https://create.kahoot.it/share/network-review-day-2-part-2/e58985fb-5475-4655-b509-8e0d80deefa2)
 
-[Day 2 part 3](https://create.kahoot.it/share/network-review-day-2-part-3/eb292176-0647-496f-8116-c5f9c3a08d4d)
+[Day 2 Part 3](https://create.kahoot.it/share/network-review-day-2-part-3/eb292176-0647-496f-8116-c5f9c3a08d4d)
 
 # Security+ Kahoots
 
 [Day 1](https://create.kahoot.it/share/security-review-day-1/04fb811c-af36-42de-b038-151b64b656b3)
+
+[Day 2 Part 1](https://create.kahoot.it/share/security-review-day-2-part-1/b06951e1-c3ce-43ee-a86a-2c1ebaaf2dc9)
+
+[Day 2 Part 2](https://create.kahoot.it/share/security-review-day-2-part-2/5b9fc5a1-3a52-4bd3-a8fb-c73e32d0917e)
+
+[Day 2 Part 3](https://create.kahoot.it/share/security-review-day-2-part-3/e954411b-b029-4a8c-85b4-ec764f219df2)
