@@ -31,3 +31,5 @@ Welcome to the Cert-Reviews wiki!
 [Day 2 part 3](https://create.kahoot.it/share/network-review-day-2-part-3/eb292176-0647-496f-8116-c5f9c3a08d4d)
 
 # Security+ Kahoots
+
+[Day 1](https://create.kahoot.it/share/security-review-day-1/04fb811c-af36-42de-b038-151b64b656b3)
